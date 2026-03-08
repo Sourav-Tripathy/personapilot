@@ -79,7 +79,7 @@ The UI uses simple polling (no websockets) so it stays easy to run locally.
 
 ## Configuration
 
-Backend environment variables (see `backend/README.md` for details):
+Backend environment variables :
 
 - `MONGODB_URI` (required)
 - `MONGODB_DB` (optional; default `personapilot`)
@@ -95,9 +95,6 @@ Frontend:
 
 - `NEXT_PUBLIC_API_URL` (default `http://localhost:8000`)
 
-Security note:
-
-- Do not commit secrets. Keep keys/URIs only in local `.env` files. The repo includes `.gitignore` rules to ignore `.env`, `.venv`, `.next`, `node_modules`, etc.
 
 ## Running Locally
 
