@@ -1,0 +1,17 @@
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Local environment
+.env
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Webhook execution logs
+bolna_webhook_execution_*.json
